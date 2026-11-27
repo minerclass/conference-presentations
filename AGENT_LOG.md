@@ -6,6 +6,12 @@ Purpose: this work happens from more than one machine, so local notes are not a
 reliable history. Anything an agent should know about a past change belongs
 here, in the repository, not in a local file.
 
+## 2026-11-27 - Link the Emerging Technology Hub
+
+**Changed.** `index.html`. Written on: mac · claude-code. Requested by Micah.
+
+Added <https://minerclass.github.io/emerging-tech-hub/> to the footer hub links, and let those links wrap as whole phrases. No other content changed.
+
 ## Conventions
 
 - Newest entry first. Never rewrite or delete an existing entry; correct it with
