@@ -6,6 +6,22 @@ Purpose: this work happens from more than one machine, so local notes are not a
 reliable history. Anything an agent should know about a past change belongs
 here, in the repository, not in a local file.
 
+## 2026-12-02 - Update session dates
+
+**Changed.** `index.html`. Written on: mac · claude-code. Requested by Micah.
+
+- Hero now shows the next scheduled session: NSSLA, "Leading with
+  Technoskepticism," Chicago, December 3, 2026, and mentions NCSS on December 4.
+- "Most recent conference session" became "Most recent session": PD365,
+  October 27, 2026 (was DuPage, June 11).
+- PD365 (Oct 27), Imagine Learning (Oct 6), and IETL (Sep 25) changed from
+  Upcoming to Delivered.
+- NCSS card dated December 4, 2026, marked Upcoming, and moved to the top.
+  Added an NSSLA card for December 3. Both sources: the Research knowledge-graph
+  notes for the two decks (accepted sessions).
+- After December 4, mark both Delivered and move the hero to the next confirmed
+  session or a "most recent" line.
+
 ## 2026-11-27 - Link the Emerging Technology Hub
 
 **Changed.** `index.html`. Written on: mac · claude-code. Requested by Micah.
