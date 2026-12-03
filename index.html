@@ -179,9 +179,9 @@
       display: grid; grid-template-columns: 90px 1.1fr 1.7fr auto; gap: 32px; align-items: center;
       min-height: 160px; padding: 28px 0; border-bottom: 1px solid var(--line);
     }
-    .presentation[data-audience="scholar"] { --accent: var(--blue); }
-    .presentation[data-audience="civic"] { --accent: var(--coral); }
-    .presentation[data-audience="leadership"] { --accent: #9b8ee8; }
+    .presentation[data-audience^="scholar"] { --accent: var(--blue); }
+    .presentation[data-audience^="civic"] { --accent: var(--coral); }
+    .presentation[data-audience^="leadership"] { --accent: #9b8ee8; }
     .presentation[hidden] { display: none; }
     .year { color: var(--accent); font: 500 1.4rem Georgia, serif; }
     .event strong { display: block; font: 500 1.3rem Georgia, serif; }
@@ -434,12 +434,12 @@
       </form>
       <p class="archive-help" id="archive-help">Filters work together. Every result opens a public presentation in the same tab. Press Escape in the search field to clear the search.</p>
       <div class="presentations" id="presentation-list" aria-describedby="archive-help">
-        <article class="presentation" data-audience="civic" data-format="session">
+        <article class="presentation" data-audience="civic leadership" data-format="session">
           <time class="year" datetime="2026-12-04">2026</time><div class="event"><strong>NCSS Historical Inquiry Edition</strong><span>Upcoming 106th NCSS Annual Conference session · December 4, 2026</span></div>
           <div class="talk"><h3 id="talk-ncss">When AI Does the Thinking</h3><p>Preserve sourcing, contextualization, corroboration, and accountable historical interpretation.</p><div class="presentation-meta"><span>Social studies</span><span>Conference edition</span><span>Upcoming</span></div></div>
           <a class="view" aria-labelledby="talk-ncss" href="https://minerclass.github.io/historical-inquiry-friction/ncss-historical-inquiry/">View &rarr;</a>
         </article>
-        <article class="presentation" data-audience="civic" data-format="session">
+        <article class="presentation" data-audience="civic leadership" data-format="session">
           <time class="year" datetime="2026-12-03">2026</time><div class="event"><strong>NSSLA</strong><span>Upcoming leadership session · December 3, 2026</span></div>
           <div class="talk"><h3 id="talk-nssla">Leading with Technoskepticism</h3><p>Use a four-question diagnostic to plan for infrastructure friction across policy, professional learning, assessment, and communication.</p><div class="presentation-meta"><span>Social studies leaders</span><span>55-minute session</span><span>Upcoming</span></div></div>
           <a class="view" aria-labelledby="talk-nssla" href="https://minerclass.github.io/historical-inquiry-friction/nssla-leading-with-technoskepticism/">View &rarr;</a>
@@ -605,7 +605,7 @@
 
       presentations.forEach((presentation) => {
         const matchesQuery = !query || normalize(presentation.textContent).includes(query);
-        const matchesAudience = audience === "all" || presentation.dataset.audience === audience;
+        const matchesAudience = audience === "all" || presentation.dataset.audience.split(" ").includes(audience);
         const matchesFormat = format === "all" || presentation.dataset.format === format;
         const show = matchesQuery && matchesAudience && matchesFormat;
         presentation.hidden = !show;

@@ -6,6 +6,15 @@ Purpose: this work happens from more than one machine, so local notes are not a
 reliable history. Anything an agent should know about a past change belongs
 here, in the repository, not in a local file.
 
+## 2026-12-02 - Let a card belong to more than one audience
+
+**Changed.** `index.html`. Written on: mac · claude-code. Requested by Micah.
+
+- `data-audience` can now hold several space-separated values. The filter
+  matches any of them; the card's accent color comes from the first value.
+- NSSLA and NCSS cards are now `civic leadership`, so they appear under both
+  Social studies and District leadership.
+
 ## 2026-12-02 - Update session dates
 
 **Changed.** `index.html`. Written on: mac · claude-code. Requested by Micah.
