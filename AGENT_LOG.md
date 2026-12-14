@@ -6,6 +6,20 @@ Purpose: this work happens from more than one machine, so local notes are not a
 reliable history. Anything an agent should know about a past change belongs
 here, in the repository, not in a local file.
 
+## 2026-12-14 - Mark the Chicago sessions delivered; add IETC and the fall colloquium
+
+**Changed.** `index.html` and `README.md`. Written on: surface-arm · claude-code. Requested by Micah.
+
+- NSSLA (Dec 3) and NCSS (Dec 4) cards now read "Delivered"; "Upcoming" removed
+  from their event lines.
+- New cards: IETC 2026, The Great Bypass (Nov 12, `ietc-2026-great-bypass`), and
+  the NLU Fall 2026 Doctoral Colloquium presentation (Nov 7,
+  `nlu-colloquium-fall-2026`). The May 2026 colloquium card is a different event.
+- The featured block no longer says "Next scheduled session". It shows NCSS as the
+  most recent session, with NSSLA alongside, and IETC under "Earlier this fall".
+  No later session was confirmed, so none is announced.
+- Count: 21 to 23 cards. The static text said 20 before this change, one behind.
+
 ## 2026-12-02 - Let a card belong to more than one audience
 
 **Changed.** `index.html`. Written on: mac · claude-code. Requested by Micah.
